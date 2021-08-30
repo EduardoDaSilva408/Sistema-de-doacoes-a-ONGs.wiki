@@ -1,1 +1,3 @@
-Welcome to the Sistema-de-doacoes-a-ONGs wiki!
+Bem vindo ao Donate!
+
+Conheça um pouco do projeto aqui: 
