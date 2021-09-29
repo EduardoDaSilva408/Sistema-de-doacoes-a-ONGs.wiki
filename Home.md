@@ -1,3 +1,3 @@
-<h3> _Bem vindo ao Donate!_</h3>
+<h3> Bem vindo ao Donate!</h3>
 
 Conheça um pouco do projeto aqui:
