@@ -1,3 +1,3 @@
-_Bem vindo ao Donate!__
+_Bem vindo ao Donate!_
 
 Conheça um pouco do projeto aqui:
